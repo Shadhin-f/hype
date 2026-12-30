@@ -1,0 +1,9 @@
+{
+  "microphone": "",
+  "speech_language": "en",
+  "nvidia_folders": ["%LOCALAPPDATA%\\Programs\\Ollama\\lib\\ollama\\cuda_v12"],
+  "confirm_words": ["send", "post", "publish", "tweet", "comment", "reply", "delete", "erase", "empty recycle bin", "empty bin", "empty trash", "permanently", "discard", "don't save", "buy", "pay", "purchase", "place order", "order now", "checkout", "transfer", "donate"],
+  "blocked_title_words": ["bank", "banking", "password manager", "crypto wallet", "User Account Control"],
+  "blocked_apps": ["claude.exe", "cmd.exe", "powershell.exe", "pwsh.exe", "powershell_ise.exe", "windowsterminal.exe", "openconsole.exe", "conhost.exe", "wt.exe", "bash.exe", "mintty.exe", "regedit.exe", "mmc.exe", "taskmgr.exe", "consent.exe", "credentialuibroker.exe", "securityhealthui.exe", "1password.exe", "bitwarden.exe", "keepass.exe", "keepassxc.exe", "lastpass.exe", "dashlane.exe"],
+  "enter_sends_apps": ["discord.exe", "slack.exe", "ms-teams.exe", "teams.exe", "whatsapp.exe", "whatsapp.root.exe", "telegram.exe", "signal.exe", "outlook.exe", "olk.exe", "skype.exe", "messenger.exe"]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+actions.log
+hype.log
+/build/
+/dist/

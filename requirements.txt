@@ -1,0 +1,6 @@
+comtypes==1.4.17
+pillow
+pywin32
+psutil
+PySide6-Essentials
+faster-whisper
